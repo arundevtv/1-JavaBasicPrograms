@@ -1,0 +1,26 @@
+package strings;
+
+public class RevString {
+
+public static void main(String[] args) {
+		
+		int [] num= {2,4,8,5};
+		
+		int len=num.length;
+		int larg=0;
+		
+		for(int i=0;i+1>=len-1;i++) {
+			if(num[i]>num[i+1]) {
+				larg=num[i];
+			}
+			else {
+				larg=num[i+1];
+			}
+		}
+		System.out.println(larg);
+	}
+
+
+	
+
+}

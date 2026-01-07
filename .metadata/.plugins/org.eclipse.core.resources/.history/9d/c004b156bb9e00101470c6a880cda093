@@ -1,0 +1,43 @@
+package strings;
+
+import java.util.Arrays;
+
+public class RevString {
+
+public static void main(String[] args) {
+
+	
+	
+	
+	
+	
+	
+	 	String str1 = "race";
+	    String str2 = "cares";
+	    
+
+
+
+	      // convert strings to char array
+	      char[] ca1 = str1.toCharArray();
+	      char[] ca2 = str2.toCharArray();
+
+
+	      Arrays.sort(ca1);
+	      Arrays.sort(ca2);
+
+	      boolean result = Arrays.equals(ca1, ca2);
+
+	      if(result) {
+	        System.out.println("are anagram.");
+	      }
+	      else {
+	        System.out.println("are not anagram.");
+	      }
+	    }
+
+	 
+
+	
+
+}

@@ -1,0 +1,11 @@
+package helloworld;
+
+class Base {
+	
+	protected int num=10;
+
+}
+
+Child1 extends Base{
+	
+}

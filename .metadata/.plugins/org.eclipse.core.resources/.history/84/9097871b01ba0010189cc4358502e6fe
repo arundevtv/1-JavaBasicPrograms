@@ -1,0 +1,43 @@
+package strings;
+
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+
+public class RevString {
+
+public static void main(String[] args) {
+
+	
+	
+	
+	
+	
+	
+	
+	String sentence="Hello.. My dear Hello!.. Dear,";
+	Map<String,Integer> frq=new HashMap();
+	String cleanString=sentence.toLowerCase()
+			.replaceAll("[^a-zA-Z0-9]", " ") 
+            .trim();
+	
+	String [] words=cleanString.split("\\s+");
+	System.out.println(Arrays.toString(words));
+	
+	for(String w:words) {
+		frq.put(w,frq.getOrDefault(w, 0)+1);
+	}
+	for(Map.Entry<String, Integer> entry :frq.entrySet())
+	{
+	System.out.println(entry.getKey()+"->"
+	+entry.getValue());
+	}
+	
+	
+
+}
+
+
+	
+
+}
